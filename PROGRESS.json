@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-04",
+  "game": "最後一隻蚊子",
+  "genre": "俯視角潛行動作",
+  "scope": "單人、三關、手機觸控與桌面鍵盤、65 / 49 / 37 秒",
+  "status": "playable",
+  "completed": [
+    "選題與玩法規格",
+    "相依套件安裝",
+    "三關及難度曲線",
+    "ImageGen 場景與像素特效",
+    "瀏覽器實玩與三關流程模擬",
+    "Vite 建置及單檔封裝",
+    "手機橫直版面、觸控移動及點畫面叮咬"
+  ],
+  "documents": [
+    "AGENTS.md",
+    "README.md",
+    "PLAYTEST.md",
+    "WORKFLOW.md",
+    "SKILLS_REGISTRY.md",
+    "docs/GDD.md",
+    "docs/ART_BIBLE.md",
+    "docs/CONCEPT_PROMPT.md",
+    "docs/IMAGE_GENERATION.md",
+    "docs/VFX_DESIGN.md",
+    "docs/GAME_BALANCE.md"
+  ],
+  "limits": [
+    "未做實體手機、跨瀏覽器及音效聽感測試"
+  ],
+  "submission": "待確認繳交平台和格式"
+}

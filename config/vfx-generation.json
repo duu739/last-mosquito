@@ -1,0 +1,8 @@
+{
+  "generator":"Phaser Graphics",
+  "effects":[
+    {"id":"wind","colors":["#9abffe","#b5e0ff"],"trigger":"關卡內持續播放","loop":true,"output":"src/art.js"},
+    {"id":"target","colors":["#ffce7d"],"trigger":"目前叮咬點或逃離窗戶","loop":true,"output":"src/art.js"},
+    {"id":"swat","colors":["#ff7778","#ffcba2"],"trigger":"成功叮咬或警戒滿","loop":false,"warningSecondsByLevel":[0.64,0.49,0.42],"impactSeconds":0.34,"output":"src/art.js"}
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "room": { "width": 900, "height": 520, "inset": 25 },
+  "health": 3,
+  "speed": 215,
+  "noticeFade": 42,
+  "hideFade": 140,
+  "invulnerability": 1.05,
+  "levels": [
+    {
+      "id": "bedroom",
+      "name": "午夜臥室",
+      "brief": "穿過擺頭風扇，趁熟睡時叮三口。",
+      "duration": 65,
+      "biteRange": 32,
+      "noticeRange": 104,
+      "noticeGain": 36,
+      "swatRadius": 54,
+      "swatDelay": 0.64,
+      "swatRecovery": 1.15,
+      "spawn": { "x": 174, "y": 199 },
+      "exit": { "x": 174, "y": 130, "radius": 35 },
+      "targets": [
+        { "x": 569, "y": 203, "label": "手腕" },
+        { "x": 652, "y": 142, "label": "肩膀" },
+        { "x": 677, "y": 347, "label": "腳踝" }
+      ],
+      "shelters": [
+        { "x": 36, "y": 416, "w": 177, "h": 57 },
+        { "x": 810, "y": 478, "w": 64, "h": 23 }
+      ],
+      "fans": [
+        { "x": 361, "y": 400, "range": 307, "spread": 0.39, "baseAngle": -0.85, "swing": 0.34, "frequency": 1.35, "phase": 0, "force": 108 }
+      ]
+    },
+    {
+      "id": "living-room",
+      "name": "深夜客廳",
+      "brief": "沙發上的人睡得淺。警戒升得更快，從茶几下繞行。",
+      "duration": 49,
+      "biteRange": 29,
+      "noticeRange": 118,
+      "noticeGain": 54,
+      "swatRadius": 63,
+      "swatDelay": 0.49,
+      "swatRecovery": 0.9,
+      "spawn": { "x": 732, "y": 391 },
+      "exit": { "x": 752, "y": 85, "radius": 34 },
+      "targets": [
+        { "x": 433, "y": 208, "label": "腳踝" },
+        { "x": 271, "y": 225, "label": "右手腕" },
+        { "x": 167, "y": 191, "label": "臉頰" },
+        { "x": 238, "y": 224, "label": "左手腕" }
+      ],
+      "shelters": [
+        { "x": 153, "y": 436, "w": 168, "h": 36 },
+        { "x": 594, "y": 231, "w": 102, "h": 29 }
+      ],
+      "fans": [
+        { "x": 596, "y": 344, "range": 365, "spread": 0.43, "baseAngle": -2.54, "swing": 0.48, "frequency": 1.95, "phase": 0.6, "force": 153 }
+      ]
+    },
+    {
+      "id": "gaming-study",
+      "name": "電競書房",
+      "brief": "人醒著，兩股氣流交錯。叮完就飛離紅圈。",
+      "duration": 37,
+      "biteRange": 27,
+      "noticeRange": 133,
+      "noticeGain": 73,
+      "swatRadius": 72,
+      "swatDelay": 0.42,
+      "swatRecovery": 0.7,
+      "spawn": { "x": 126, "y": 420 },
+      "exit": { "x": 65, "y": 412, "radius": 33 },
+      "targets": [
+        { "x": 557, "y": 160, "label": "左手腕" },
+        { "x": 613, "y": 190, "label": "後頸" },
+        { "x": 669, "y": 163, "label": "右手腕" },
+        { "x": 647, "y": 200, "label": "右手肘" },
+        { "x": 570, "y": 202, "label": "左手肘" }
+      ],
+      "shelters": [
+        { "x": 233, "y": 188, "w": 112, "h": 31 },
+        { "x": 741, "y": 231, "w": 58, "h": 28 }
+      ],
+      "fans": [
+        { "x": 439, "y": 331, "range": 330, "spread": 0.38, "baseAngle": -0.89, "swing": 0.51, "frequency": 2.3, "phase": 0.2, "force": 152 },
+        { "x": 782, "y": 305, "range": 316, "spread": 0.39, "baseAngle": -2.29, "swing": 0.4, "frequency": 1.85, "phase": 2, "force": 140 }
+      ]
+    }
+  ]
+}

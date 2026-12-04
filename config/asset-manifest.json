@@ -1,0 +1,9 @@
+[
+  {"id":"bedroom","category":"scene","path":"src/assets/bedroom.jpg","method":"ImageGen","size":[900,520]},
+  {"id":"living-room","category":"scene","path":"src/assets/living-room.jpg","method":"ImageGen","size":[900,520]},
+  {"id":"gaming-study","category":"scene","path":"src/assets/gaming-study.jpg","method":"ImageGen","size":[900,520]},
+  {"id":"mosquito-and-fans","category":"sprites","path":"src/art.js","method":"Phaser Graphics"},
+  {"id":"effects","category":"vfx","path":"src/art.js","method":"Phaser Graphics"},
+  {"id":"hud","category":"ui","path":"src/style.css","method":"HTML and CSS"},
+  {"id":"sound","category":"audio","path":"src/main.js","method":"Web Audio synthesis"}
+]

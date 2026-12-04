@@ -1,0 +1,9 @@
+{
+  "reference": "使用者提供的分鏡圖04，風格及燈光參考",
+  "assets": [
+    {"id":"bedroom","description":"窗景、木地板、暖黃床燈與熟睡人類","generator":"ImageGen","output":"src/assets/bedroom.jpg","status":"implemented"},
+    {"id":"living-room","description":"藍色沙發、夜景窗戶、茶几與落地燈","generator":"ImageGen","output":"src/assets/living-room.jpg","status":"implemented"},
+    {"id":"gaming-study","description":"雙螢幕、電競椅、書櫃及左側夜景窗","generator":"ImageGen","output":"src/assets/gaming-study.jpg","status":"implemented"},
+    {"id":"mosquito-and-fans","description":"硬邊像素蚊子、葉片轉動的風扇","generator":"Phaser Graphics","output":"src/art.js","status":"implemented"}
+  ]
+}

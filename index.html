@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="飛過午夜臥室、深夜客廳和電競書房，在天亮前逃出去。">
+  <meta name="theme-color" content="#100f1d">
+  <title>最後一隻蚊子</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <main class="game">
+    <header>
+      <div class="brand"><span class="moon" aria-hidden="true">☾</span><div><h1>最後一隻蚊子</h1><p id="stage-name">01 / 03　午夜臥室</p></div></div>
+      <div class="actions"><button id="pause" disabled>暫停</button><button id="sound" aria-pressed="true">音效開啟</button></div>
+    </header>
+    <div class="hud">
+      <div class="metric"><span>生命</span><strong id="health" aria-label="生命 3 / 3">♥ ♥ ♥</strong></div>
+      <div class="metric"><span>叮咬進度</span><strong id="bites" aria-label="叮咬 0 / 3">◇ ◇ ◇</strong></div>
+      <div class="metric"><label for="alert">人類警戒</label><meter id="alert" min="0" max="100" value="0"></meter></div>
+      <div class="metric"><span>距離天亮</span><strong id="time">01:05</strong></div>
+    </div>
+    <div class="play-area">
+      <section class="stage" aria-label="遊戲區">
+        <div id="board" aria-hidden="true"></div>
+        <div class="overlay" id="overlay">
+          <div class="panel">
+            <p class="overline" id="eyebrow">第一關 · 午夜臥室</p>
+            <h2 id="overlay-title">叮了就跑。</h2>
+            <p id="overlay-copy">從臥室飛到電競書房。沿金色標記叮咬，再從窗戶離開。</p>
+            <p id="rotate-hint">建議把手機轉成橫向，遊戲畫面更大。</p>
+            <button class="primary" id="play" disabled>開始夜襲</button>
+          </div>
+        </div>
+      </section>
+      <div class="touch-pad" id="touch-pad" role="group" aria-label="觸控方向鍵">
+        <button type="button" data-key="ArrowUp" aria-label="向上" disabled>↑</button>
+        <button type="button" data-key="ArrowLeft" aria-label="向左" disabled>←</button>
+        <button type="button" data-key="ArrowDown" aria-label="向下" disabled>↓</button>
+        <button type="button" data-key="ArrowRight" aria-label="向右" disabled>→</button>
+      </div>
+    </div>
+    <footer>
+      <div class="controls"><span><kbd>WASD</kbd>／<kbd>方向鍵</kbd> 移動</span><span><kbd>空白鍵</kbd> 叮咬</span><span><kbd>Esc</kbd> 暫停</span></div>
+      <div class="touch-help">按住方向鍵移動 · 點遊戲畫面叮咬</div>
+      <p id="hint" aria-live="polite">藍色是氣流，綠色虛線可藏身。</p>
+    </footer>
+    <noscript>請在瀏覽器啟用 JavaScript 後重新開啟。</noscript>
+  </main>
+</body>
+</html>
